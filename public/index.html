@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CMC Market Agent</title>
+  <meta name="description" content="Ask an AI analyst about the crypto and tokenized real-world-asset markets. Every answer is built from live CoinMarketCap API data, with its sources shown." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%233861fb'/><path d='M7 21l6-7 5 4 7-9' stroke='white' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="28" height="28"><rect width="32" height="32" rx="8" fill="var(--accent)"/><path d="M7 21l6-7 5 4 7-9" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+      <div>
+        <h1>CMC Market Agent</h1>
+        <p class="tagline">An AI analyst answering from live CoinMarketCap data</p>
+      </div>
+    </div>
+    <div class="live" id="live"><span class="dot"></span><span id="live-text">Connecting…</span></div>
+  </header>
+
+  <section class="strip" id="strip" aria-label="Market snapshot">
+    <div class="tile"><span class="label">Total market cap</span><span class="value" id="t-mcap">—</span><span class="delta" id="t-mcap-d"></span></div>
+    <div class="tile"><span class="label">24h volume</span><span class="value" id="t-vol">—</span><span class="delta" id="t-vol-d"></span></div>
+    <div class="tile"><span class="label">BTC dominance</span><span class="value" id="t-btc">—</span><span class="delta" id="t-btc-d"></span></div>
+    <div class="tile fg"><span class="label">Fear &amp; Greed</span><span class="value" id="t-fg">—</span><span class="meter"><span id="t-fg-bar"></span></span><span class="delta" id="t-fg-l"></span></div>
+  </section>
+
+  <main class="layout">
+    <section class="chat" aria-label="Chat with the market agent">
+      <div class="messages" id="messages" aria-live="polite">
+        <div class="welcome" id="welcome">
+          <h2>Ask anything about the market</h2>
+          <p>The agent picks the right CoinMarketCap endpoints, fetches live data and explains it. Every answer lists the exact API calls it made.</p>
+          <div class="chips" id="chips">
+            <button type="button">How is the crypto market doing today?</button>
+            <button type="button">Compare BTC, ETH and SOL over the last 7 days</button>
+            <button type="button">Which top-50 coins moved the most in 24h?</button>
+            <button type="button">What are the biggest tokenized real-world assets?</button>
+            <button type="button">How is tokenized gold doing, and who issues it?</button>
+            <button type="button">Is market sentiment fearful or greedy right now?</button>
+          </div>
+        </div>
+      </div>
+      <form class="composer" id="composer">
+        <label for="q" class="sr-only">Your question</label>
+        <textarea id="q" rows="1" maxlength="500" placeholder="Ask about prices, movers, sentiment, RWAs…" autocomplete="off"></textarea>
+        <button type="submit" id="send" aria-label="Send">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </form>
+      <p class="fine">Data: CoinMarketCap API. Not financial advice.</p>
+    </section>
+
+    <aside class="side">
+      <section class="panel">
+        <h3>Top 10 by market cap</h3>
+        <table class="mini" id="top"><tbody><tr><td class="muted">Loading…</td></tr></tbody></table>
+      </section>
+      <section class="panel">
+        <h3>Top tokenized real-world assets</h3>
+        <table class="mini" id="rwa"><tbody><tr><td class="muted">Loading…</td></tr></tbody></table>
+      </section>
+    </aside>
+  </main>
+
+  <template id="tpl-msg">
+    <article class="msg">
+      <div class="bubble"></div>
+      <details class="sources" hidden>
+        <summary></summary>
+        <ol class="steps"></ol>
+        <ul class="calls"></ul>
+      </details>
+    </article>
+  </template>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>

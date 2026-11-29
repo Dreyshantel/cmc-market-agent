@@ -1,0 +1,21 @@
+# Render Blueprint: https://render.com/docs/blueprint-spec
+# New > Blueprint > pick this repo. Render asks for the two secret keys below.
+services:
+  - type: web
+    name: cmc-market-agent
+    runtime: node
+    plan: free
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      - key: CMC_API_KEY
+        sync: false
+      - key: AI_API_KEY
+        sync: false
+      - key: CMC_SAVE_SAMPLES
+        value: "false"
+      - key: CMC_CACHE_TTL_SECONDS
+        value: "60"

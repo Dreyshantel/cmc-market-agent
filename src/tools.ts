@@ -62,7 +62,7 @@ export const TOOLS: Tool[] = [
   define({
     name: 'get_quotes',
     description:
-      'Live price, 1h/24h/7d % change, 24h volume (and its change), market cap and rank for specific coins by symbol.',
+      'Live price, 1h/24h/7d % change, 24h volume (and its change), market cap and rank for specific CRYPTOCURRENCIES by symbol. Never use it for real-world assets (gold, stocks, ETFs, treasuries): crypto tickers like GOLD or NVDA are unrelated tokens. Use get_rwa_quotes for those.',
     endpoint: ENDPOINTS.quotes,
     shape: { symbols },
     run: (cmc, a) => getQuotes(cmc, a.symbols),
@@ -115,14 +115,15 @@ export const TOOLS: Tool[] = [
   define({
     name: 'get_rwa_quotes',
     description:
-      'Detail for specific real-world assets by CMC RWA symbol (e.g. ["GOLD","AAPL","NVDA"]; gold is GOLD, not XAU; if unsure, call get_rwa_assets first to see exact symbols): average tokenized price, tokenized market cap and volume, and the top tokens that represent it with their issuers.',
+      'Detail for specific real-world assets by CMC RWA symbol (e.g. ["GOLD","AAPL","NVDA"]; gold is GOLD, not XAU; if unsure, call get_rwa_assets first to see exact symbols): average tokenized price, tokenized market cap and volume, and the tokens that represent it (e.g. PAXG, XAUt for gold) with each token\'s issuer, price, market cap and volume. This is THE tool for "how is <asset> doing" and "who issues <asset>".',
     endpoint: ENDPOINTS.rwaQuotes,
     shape: { symbols },
     run: (cmc, a) => getRwaQuotes(cmc, a.symbols),
   }),
   define({
     name: 'get_rwa_issuers',
-    description: 'Active issuers of tokenized real-world assets and how many tokens each issues.',
+    description:
+      'Market-wide list of tokenized-RWA issuers and how many tokens each issues across ALL assets. Not per asset: for who issues a specific asset, use get_rwa_quotes.',
     endpoint: ENDPOINTS.rwaIssuers,
     shape: { limit: z.number().int().min(1).max(100).default(20) },
     run: (cmc, a) => getRwaIssuers(cmc, a.limit),

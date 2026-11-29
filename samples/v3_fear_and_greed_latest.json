@@ -12,14 +12,14 @@
     "body": {
       "data": {
         "value": 9,
-        "update_time": "2026-11-29T23:08:10.021Z",
+        "update_time": "2026-11-29T23:23:11.130Z",
         "value_classification": "Extreme fear"
       },
       "status": {
-        "timestamp": "2026-11-29T23:11:36.642Z",
+        "timestamp": "2026-11-29T23:27:13.683Z",
         "error_code": "0",
         "error_message": "",
-        "elapsed": 4,
+        "elapsed": 3,
         "credit_count": 1
       }
     }

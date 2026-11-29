@@ -58,17 +58,31 @@ export type CmcClientOptions = {
  * - records every call (endpoint, credits, latency) so the UI can show its sources;
  * - optionally writes each real response to samples/ as proof of live API calls.
  */
+type Cache = Map<string, { expires: number; body: unknown }>;
+
+const MAX_LOG = 500;
+
 export class CmcClient {
-  private readonly cache = new Map<string, { expires: number; body: unknown }>();
   private readonly log: CmcCall[] = [];
   private readonly baseUrl: string;
   private readonly fetchFn: typeof fetch;
   private readonly now: () => number;
 
-  constructor(private readonly options: CmcClientOptions) {
+  constructor(
+    private readonly options: CmcClientOptions,
+    private readonly cache: Cache = new Map(),
+  ) {
     this.baseUrl = (options.baseUrl ?? 'https://pro-api.coinmarketcap.com').replace(/\/+$/, '');
     this.fetchFn = options.fetchFn ?? fetch;
     this.now = options.now ?? Date.now;
+  }
+
+  /**
+   * A client that shares this one's cache but keeps its own call log, so concurrent
+   * web requests each report only their own sources.
+   */
+  scoped(): CmcClient {
+    return new CmcClient(this.options, this.cache);
   }
 
   get calls(): readonly CmcCall[] {
@@ -153,6 +167,12 @@ export class CmcClient {
 
   private record(call: Omit<CmcCall, 'at'>): void {
     this.log.push({ ...call, at: new Date(this.now()).toISOString() });
+    if (this.log.length > MAX_LOG) this.log.splice(0, this.log.length - MAX_LOG);
+    // Drop expired cache entries now and then so a long-running server doesn't grow.
+    if (this.cache.size > 200) {
+      const now = this.now();
+      for (const [key, entry] of this.cache) if (entry.expires <= now) this.cache.delete(key);
+    }
   }
 
   private async saveSample(

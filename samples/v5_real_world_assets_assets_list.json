@@ -3,11 +3,10 @@
     "method": "GET",
     "url": "https://pro-api.coinmarketcap.com/v5/real-world-assets/assets/list",
     "params": {
-      "asset_type": "commodity",
       "sort": "tokenized_market_cap",
       "sort_dir": "desc",
       "start": "1",
-      "limit": "5"
+      "limit": "6"
     },
     "headers": {
       "X-CMC_PRO_API_KEY": "<redacted>"
@@ -17,8 +16,8 @@
     "httpStatus": 200,
     "body": {
       "data": {
-        "total_size": 4,
-        "has_more": false,
+        "total_size": 7942,
+        "has_more": true,
         "rwa_assets": [
           {
             "name": "Gold",
@@ -28,97 +27,143 @@
               {
                 "symbol": "USD",
                 "crypto_id": 2781,
-                "average_tokenized_price": 3653.090432955603,
-                "tokenized_market_cap": 4475798777.374727,
-                "tokenized_volume_24h": 128285776.10593325,
-                "last_updated": "2026-11-29T23:11:05.000Z"
+                "average_tokenized_price": 3671.1771183802057,
+                "tokenized_market_cap": 4497936016.971103,
+                "tokenized_volume_24h": 134698528.1277433,
+                "last_updated": "2026-11-29T23:26:05.000Z"
               }
             ],
             "rwa_id": 1,
             "asset_type": "commodity",
             "rwa_rank": 1,
             "has_tokens": true,
-            "average_tokenized_price": 3653.090432955603,
-            "tokenized_market_cap": 4475798777.374727,
-            "tokenized_volume_24h": 128285776.10593325,
-            "last_updated": "2026-11-29T23:12:11.000Z"
+            "average_tokenized_price": 3671.1771183802057,
+            "tokenized_market_cap": 4497936016.971103,
+            "tokenized_volume_24h": 134698528.1277433,
+            "last_updated": "2026-11-29T23:26:11.000Z"
           },
           {
-            "name": "Silver",
-            "symbol": "SILVER",
-            "slug": "silver",
+            "name": "Nvidia Corp",
+            "symbol": "NVDA",
+            "slug": "nvidia",
             "quotes": [
               {
                 "symbol": "USD",
                 "crypto_id": 2781,
-                "average_tokenized_price": 43.90437961383783,
-                "tokenized_market_cap": 0,
-                "tokenized_volume_24h": 53363.48325588,
-                "last_updated": "2026-11-29T23:11:05.000Z"
+                "average_tokenized_price": 150.2006466634314,
+                "tokenized_market_cap": 426625382.11129713,
+                "tokenized_volume_24h": 104283682.39906646,
+                "last_updated": "2026-11-29T23:26:05.000Z"
               }
             ],
-            "rwa_id": 5,
-            "asset_type": "commodity",
-            "rwa_rank": 7,
+            "rwa_id": 2,
+            "asset_type": "stock",
+            "rwa_rank": 4,
             "has_tokens": true,
-            "average_tokenized_price": 43.90437961383783,
-            "tokenized_market_cap": 0,
-            "tokenized_volume_24h": 53363.48325588,
-            "last_updated": "2026-11-29T23:12:11.000Z"
+            "average_tokenized_price": 150.2006466634314,
+            "tokenized_market_cap": 426625382.11129713,
+            "tokenized_volume_24h": 104283682.39906646,
+            "last_updated": "2026-11-29T23:26:11.000Z"
           },
           {
-            "name": "Crude Oil",
-            "symbol": "CL",
-            "slug": "crude-oil",
+            "name": "SpaceX",
+            "symbol": "SPCX",
+            "slug": "spacex",
             "quotes": [
               {
                 "symbol": "USD",
                 "crypto_id": 2781,
-                "average_tokenized_price": 83.20595620151894,
-                "tokenized_market_cap": 0,
-                "tokenized_volume_24h": 0,
-                "last_updated": "2026-11-29T23:11:05.000Z"
+                "average_tokenized_price": 132.63410163357014,
+                "tokenized_market_cap": 314807001.99554324,
+                "tokenized_volume_24h": 41733706.06292433,
+                "last_updated": "2026-11-29T23:26:05.000Z"
               }
             ],
-            "rwa_id": 186,
-            "asset_type": "commodity",
-            "rwa_rank": 4671,
+            "rwa_id": 9,
+            "asset_type": "stock",
+            "rwa_rank": 9,
             "has_tokens": true,
-            "average_tokenized_price": 83.20595620151894,
-            "tokenized_market_cap": 0,
-            "tokenized_volume_24h": 0,
-            "last_updated": "2026-11-29T23:12:11.000Z"
+            "average_tokenized_price": 132.63410163357014,
+            "tokenized_market_cap": 314807001.99554324,
+            "tokenized_volume_24h": 41733706.06292433,
+            "last_updated": "2026-11-29T23:26:11.000Z"
           },
           {
-            "name": "Palladium",
-            "symbol": "XPD",
-            "slug": "palladium",
+            "name": "Circle Internet Group Inc",
+            "symbol": "CRCL",
+            "slug": "circle",
             "quotes": [
               {
                 "symbol": "USD",
                 "crypto_id": 2781,
-                "average_tokenized_price": 903.9658953815,
-                "tokenized_market_cap": 0,
-                "tokenized_volume_24h": 0,
-                "last_updated": "2026-11-29T23:11:05.000Z"
+                "average_tokenized_price": 49.382475049900506,
+                "tokenized_market_cap": 295015288.65607053,
+                "tokenized_volume_24h": 26230652.54069629,
+                "last_updated": "2026-11-29T23:26:05.000Z"
               }
             ],
-            "rwa_id": 16388,
-            "asset_type": "commodity",
-            "rwa_rank": 4670,
+            "rwa_id": 115,
+            "asset_type": "stock",
+            "rwa_rank": 783,
             "has_tokens": true,
-            "average_tokenized_price": 903.9658953815,
-            "tokenized_market_cap": 0,
-            "tokenized_volume_24h": 0,
-            "last_updated": "2026-11-29T23:12:11.000Z"
+            "average_tokenized_price": 49.382475049900506,
+            "tokenized_market_cap": 295015288.65607053,
+            "tokenized_volume_24h": 26230652.54069629,
+            "last_updated": "2026-11-29T23:26:11.000Z"
+          },
+          {
+            "name": "Invesco QQQ Trust",
+            "symbol": "QQQ",
+            "slug": "qqq",
+            "quotes": [
+              {
+                "symbol": "USD",
+                "crypto_id": 2781,
+                "average_tokenized_price": 653.1072100802282,
+                "tokenized_market_cap": 246581845.86786684,
+                "tokenized_volume_24h": 24022268.82374215,
+                "last_updated": "2026-11-29T23:26:05.000Z"
+              }
+            ],
+            "rwa_id": 118,
+            "asset_type": "etf",
+            "rwa_rank": 7810,
+            "has_tokens": true,
+            "average_tokenized_price": 653.1072100802282,
+            "tokenized_market_cap": 246581845.86786684,
+            "tokenized_volume_24h": 24022268.82374215,
+            "last_updated": "2026-11-29T23:26:11.000Z"
+          },
+          {
+            "name": "Alphabet Inc Class A",
+            "symbol": "GOOGL",
+            "slug": "google",
+            "quotes": [
+              {
+                "symbol": "USD",
+                "crypto_id": 2781,
+                "average_tokenized_price": 278.6132585038768,
+                "tokenized_market_cap": 211255800.17239025,
+                "tokenized_volume_24h": 29697319.68775334,
+                "last_updated": "2026-11-29T23:26:05.000Z"
+              }
+            ],
+            "rwa_id": 4,
+            "asset_type": "stock",
+            "rwa_rank": 5,
+            "has_tokens": true,
+            "average_tokenized_price": 278.6132585038768,
+            "tokenized_market_cap": 211255800.17239025,
+            "tokenized_volume_24h": 29697319.68775334,
+            "last_updated": "2026-11-29T23:26:11.000Z"
           }
         ]
       },
       "status": {
-        "timestamp": "2026-11-29T23:12:32.205Z",
+        "timestamp": "2026-11-29T23:27:13.310Z",
         "error_code": "0",
         "error_message": "",
-        "elapsed": 5,
+        "elapsed": 14,
         "credit_count": 1
       }
     }
