@@ -1,0 +1,124 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://pro-api.coinmarketcap.com/v5/real-world-assets/quotes/latest",
+    "params": {
+      "rwa_id": "1"
+    },
+    "headers": {
+      "X-CMC_PRO_API_KEY": "<redacted>"
+    }
+  },
+  "response": {
+    "httpStatus": 200,
+    "body": {
+      "data": {
+        "rwa_assets": [
+          {
+            "name": "Gold",
+            "symbol": "GOLD",
+            "slug": "gold",
+            "quotes": [
+              {
+                "symbol": "USD",
+                "crypto_id": 2781,
+                "average_tokenized_price": 3652.467440561514,
+                "tokenized_market_cap": 4475050164.972408,
+                "tokenized_volume_24h": 128185793.87625678,
+                "last_updated": "2026-11-29T23:11:05.000Z"
+              }
+            ],
+            "rwa_id": 1,
+            "asset_type": "commodity",
+            "rwa_rank": 1,
+            "has_tokens": true,
+            "average_tokenized_price": 3652.467440561514,
+            "tokenized_market_cap": 4475050164.972408,
+            "tokenized_volume_24h": 128185793.87625678,
+            "last_updated": "2026-11-29T23:11:11.334Z",
+            "tokens": [
+              {
+                "symbol": "PAXG",
+                "name": "PAX Gold",
+                "price": 3655.5793431490465,
+                "crypto_id": 4705,
+                "issuer_id": "68904c24abae9b5b9fb35815",
+                "issuer_name": "Paxos",
+                "market_cap": 1635159938.933405,
+                "volume_24h": 42617806.08901666
+              },
+              {
+                "symbol": "XAUt",
+                "name": "Tether Gold",
+                "price": 3654.887608836319,
+                "crypto_id": 5176,
+                "issuer_id": "68904e9cabae9b5b9fb358ac",
+                "issuer_name": "Tether Holdings",
+                "market_cap": 2739058899.777952,
+                "volume_24h": 82510773.20149663
+              },
+              {
+                "symbol": "XAUM",
+                "name": "Matrixdock Gold",
+                "price": 3664.1456875882104,
+                "crypto_id": 34212,
+                "issuer_id": "68905a7babae9b5b9fb35a8d",
+                "issuer_name": "Matrixdock",
+                "market_cap": 63609252.50935188,
+                "volume_24h": 356473.78056145506
+              },
+              {
+                "symbol": "CGO",
+                "name": "Comtech Gold",
+                "price": 117.48383630995744,
+                "crypto_id": 20245,
+                "issuer_id": "68904cceabae9b5b9fb35839",
+                "issuer_name": "Comtech Gold",
+                "market_cap": 16565220.919704,
+                "volume_24h": 738244.2399698137
+              },
+              {
+                "symbol": "VNXAU",
+                "name": "VNX Gold",
+                "price": 116.26733085543651,
+                "crypto_id": 22492,
+                "issuer_id": "68905b43abae9b5b9fb35a95",
+                "issuer_name": "VNX",
+                "market_cap": 4894854.629013877,
+                "volume_24h": 2353.1549500136816
+              },
+              {
+                "symbol": "XAUT0",
+                "name": "Tether Gold Tokens",
+                "price": 3639.3508525730663,
+                "crypto_id": 37082,
+                "issuer_id": "68904e9cabae9b5b9fb358ac",
+                "issuer_name": "Tether Holdings",
+                "market_cap": 16430663.950694773,
+                "volume_24h": 2055723.5189205788
+              },
+              {
+                "symbol": "XAU",
+                "name": "Gold (Derivatives)",
+                "price": 3666.4516653660767,
+                "crypto_id": 39344,
+                "issuer_id": "695e11f774b54210f3b95dc3",
+                "issuer_name": "NA (Derivatives)",
+                "market_cap": 0,
+                "volume_24h": 0
+              }
+            ],
+            "tradfi_markets": []
+          }
+        ]
+      },
+      "status": {
+        "timestamp": "2026-11-29T23:12:00.928Z",
+        "error_code": "0",
+        "error_message": "",
+        "elapsed": 7,
+        "credit_count": 1
+      }
+    }
+  }
+}

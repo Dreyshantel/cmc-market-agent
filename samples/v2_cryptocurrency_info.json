@@ -1,0 +1,776 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://pro-api.coinmarketcap.com/v2/cryptocurrency/info",
+    "params": {
+      "symbol": "SOL",
+      "skip_invalid": "true"
+    },
+    "headers": {
+      "X-CMC_PRO_API_KEY": "<redacted>"
+    }
+  },
+  "response": {
+    "httpStatus": 200,
+    "body": {
+      "data": {
+        "SOL": [
+          {
+            "id": 5426,
+            "name": "Solana",
+            "symbol": "SOL",
+            "category": "coin",
+            "description": "Solana (SOL) is a cryptocurrency launched in 2020. Solana has a current supply of 638,407,089.54746974 with 592,485,334.57301068 in circulation. The last known price of Solana is 70.12992634 USD and is down -0.69 over the last 24 hours. It is currently trading on 1193 active market(s) with $2,046,049,981.46 traded over the last 24 hours. More information can be found at https://solana.com.",
+            "slug": "solana",
+            "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/5426.png",
+            "subreddit": "solana",
+            "notice": "",
+            "tags": [
+              "pos",
+              "platform",
+              "solana-ecosystem",
+              "cms-holdings-portfolio",
+              "kenetic-capital-portfolio",
+              "alameda-research-portfolio",
+              "multicoin-capital-portfolio",
+              "okx-ventures-portfolio",
+              "layer-1",
+              "ftx-bankruptcy-estate",
+              "alleged-sec-securities",
+              "cmc-crypto-awards-2024",
+              "made-in-america",
+              "us-strategic-crypto-reserve",
+              "binance-ecosystem",
+              "binance-listing",
+              "sec-cftc-token-taxonomy",
+              "sec-cftc-digital-commodities",
+              "coinlist-launchpad"
+            ],
+            "tag-names": [
+              "PoS",
+              "Platform",
+              "Solana Ecosystem",
+              "CMS Holdings Portfolio",
+              "Kenetic Capital Portfolio",
+              "Alameda Research Portfolio",
+              "Multicoin Capital Portfolio",
+              "OKX Ventures Portfolio",
+              "Layer 1",
+              "FTX Bankruptcy Estate ",
+              "Alleged SEC Securities",
+              "CMC Crypto Awards 2024",
+              "Made in America",
+              "US Strategic Crypto Reserve",
+              "Binance Ecosystem",
+              "Binance Listing",
+              "SEC/CFTC Token Taxonomy",
+              "SEC/CFTC Digital Commodities",
+              "Coinlist Launchpad"
+            ],
+            "tag-groups": [
+              "ALGORITHM",
+              "CATEGORY",
+              "PLATFORM",
+              "CATEGORY",
+              "CATEGORY",
+              "CATEGORY",
+              "CATEGORY",
+              "CATEGORY",
+              "CATEGORY",
+              "CATEGORY",
+              "CATEGORY",
+              "CATEGORY",
+              "CATEGORY",
+              "CATEGORY",
+              "CATEGORY",
+              "CATEGORY",
+              "CATEGORY",
+              "CATEGORY",
+              "CATEGORY"
+            ],
+            "urls": {
+              "website": [
+                "https://solana.com"
+              ],
+              "twitter": [
+                "https://twitter.com/solana"
+              ],
+              "message_board": [
+                "https://solana.com/news",
+                "https://forums.solana.com"
+              ],
+              "chat": [
+                "https://solana.com/discord",
+                "https://t.me/solana"
+              ],
+              "facebook": [],
+              "explorer": [
+                "https://solscan.io/token/So11111111111111111111111111111111111111111",
+                "https://explorer.solana.com",
+                "https://solana.fm/",
+                "https://solscan.io/"
+              ],
+              "reddit": [
+                "https://reddit.com/r/solana"
+              ],
+              "technical_doc": [
+                "https://solana.com/solana-whitepaper.pdf"
+              ],
+              "source_code": [
+                "https://github.com/solana-labs"
+              ],
+              "announcement": [
+                "https://coinmarketcap.com/community/profile/Solana/"
+              ]
+            },
+            "platform": {
+              "id": "5426",
+              "name": "Solana",
+              "symbol": "SOL",
+              "slug": "solana",
+              "token_address": "So11111111111111111111111111111111111111111"
+            },
+            "date_added": "2020-04-10T00:00:00.000Z",
+            "twitter_username": "solana",
+            "is_hidden": 0,
+            "date_launched": "2020-03-16T00:00:00.000Z",
+            "contract_address": [
+              {
+                "contract_address": "So11111111111111111111111111111111111111111",
+                "platform": {
+                  "name": "Solana",
+                  "coin": {
+                    "id": "5426",
+                    "name": "Solana",
+                    "symbol": "SOL",
+                    "slug": "solana"
+                  }
+                }
+              }
+            ],
+            "self_reported_circulating_supply": 525236893.3,
+            "self_reported_market_cap": 36766221554.01799,
+            "infinite_supply": true
+          },
+          {
+            "id": 16116,
+            "name": "Wrapped Solana",
+            "symbol": "SOL",
+            "category": "token",
+            "description": "Wrapped Solana (SOL) is a cryptocurrency and operates on the Solana platform. Wrapped Solana has a current supply of 1,830,660.34251542. The last known price of Wrapped Solana is 70.05960073 USD and is down -0.69 over the last 24 hours. It is currently trading on 15184 active market(s) with $207,558,850.03 traded over the last 24 hours. More information can be found at https://solana.com/.",
+            "slug": "wrapped-solana",
+            "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/16116.png",
+            "subreddit": "solana",
+            "notice": "",
+            "tags": [
+              "defi",
+              "ethereum-ecosystem",
+              "avalanche-ecosystem",
+              "solana-ecosystem",
+              "polygon-ecosystem",
+              "terra-ecosystem",
+              "near-protocol-ecosystem",
+              "bnb-chain-ecosystem",
+              "osmosis-ecosystem",
+              "rehypothecated-crypto",
+              "neon-evm-ecosystem",
+              "monad-ecosystem"
+            ],
+            "tag-names": [
+              "DeFi",
+              "Ethereum Ecosystem",
+              "Avalanche Ecosystem",
+              "Solana Ecosystem",
+              "Polygon Ecosystem",
+              "Terra Ecosystem",
+              "Near Protocol Ecosystem",
+              "BNB Chain Ecosystem",
+              "Osmosis Ecosystem",
+              "Rehypothecated Crypto",
+              "Neon EVM Ecosystem",
+              "Monad Ecosystem"
+            ],
+            "tag-groups": [
+              "CATEGORY",
+              "PLATFORM",
+              "PLATFORM",
+              "PLATFORM",
+              "PLATFORM",
+              "PLATFORM",
+              "PLATFORM",
+              "PLATFORM",
+              "PLATFORM",
+              "CATEGORY",
+              "PLATFORM",
+              "PLATFORM"
+            ],
+            "urls": {
+              "website": [
+                "https://solana.com/"
+              ],
+              "twitter": [
+                "https://twitter.com/solana"
+              ],
+              "message_board": [
+                "https://medium.com/solana-labs"
+              ],
+              "chat": [
+                "https://discordapp.com/invite/pquxPsq"
+              ],
+              "facebook": [],
+              "explorer": [
+                "https://solscan.io/token/So11111111111111111111111111111111111111112",
+                "https://bscscan.com/token/0x570a5d26f7765ecb712c0924e4de545b89fd43df",
+                "https://etherscan.io/token/0xD31a59c85aE9D8edEFeC411D448f90841571b89c",
+                "https://bscscan.com/token/0xfA54fF1a158B5189Ebba6ae130CEd6bbd3aEA76e"
+              ],
+              "reddit": [
+                "https://reddit.com/r/solana"
+              ],
+              "technical_doc": [],
+              "source_code": [],
+              "announcement": []
+            },
+            "platform": {
+              "id": "5426",
+              "name": "Solana",
+              "symbol": "SOL",
+              "slug": "solana",
+              "token_address": "So11111111111111111111111111111111111111112"
+            },
+            "date_added": "2021-12-16T04:30:23.000Z",
+            "twitter_username": "solana",
+            "is_hidden": 0,
+            "contract_address": [
+              {
+                "contract_address": "So11111111111111111111111111111111111111112",
+                "platform": {
+                  "name": "Solana",
+                  "coin": {
+                    "id": "5426",
+                    "name": "Solana",
+                    "symbol": "SOL",
+                    "slug": "solana"
+                  }
+                }
+              },
+              {
+                "contract_address": "0x570a5d26f7765ecb712c0924e4de545b89fd43df",
+                "platform": {
+                  "name": "BNB Smart Chain (BEP20)",
+                  "coin": {
+                    "id": "1839",
+                    "name": "BNB",
+                    "symbol": "BNB",
+                    "slug": "bnb"
+                  }
+                }
+              },
+              {
+                "contract_address": "0xD31a59c85aE9D8edEFeC411D448f90841571b89c",
+                "platform": {
+                  "name": "Ethereum",
+                  "coin": {
+                    "id": "1027",
+                    "name": "Ethereum",
+                    "symbol": "ETH",
+                    "slug": "ethereum"
+                  }
+                }
+              },
+              {
+                "contract_address": "terra190tqwgqx7s8qrknz6kckct7v607cu068gfujpk",
+                "platform": {
+                  "name": "Terra Classic",
+                  "coin": {
+                    "id": "4172",
+                    "name": "Terra Classic",
+                    "symbol": "LUNC",
+                    "slug": "terra-luna"
+                  }
+                }
+              },
+              {
+                "contract_address": "0xd93f7e271cb87c23aaa73edc008a79646d1f9912",
+                "platform": {
+                  "name": "Polygon",
+                  "coin": {
+                    "id": "28321",
+                    "name": "Polygon (prev. MATIC)",
+                    "symbol": "POL",
+                    "slug": "polygon-ecosystem-token"
+                  }
+                }
+              },
+              {
+                "contract_address": "0xFE6B19286885a4F7F55AdAD09C3Cd1f906D2478F",
+                "platform": {
+                  "name": "Avalanche C-Chain",
+                  "coin": {
+                    "id": "5805",
+                    "name": "Avalanche",
+                    "symbol": "AVAX",
+                    "slug": "avalanche"
+                  }
+                }
+              },
+              {
+                "contract_address": "sol.token.a11bd.near",
+                "platform": {
+                  "name": "Near",
+                  "coin": {
+                    "id": "6535",
+                    "name": "NEAR Protocol",
+                    "symbol": "NEAR",
+                    "slug": "near-protocol"
+                  }
+                }
+              },
+              {
+                "contract_address": "0x5f38248f339bf4e84a2caf4e4c0552862dc9f82a",
+                "platform": {
+                  "name": "Neon EVM",
+                  "coin": {
+                    "id": "23015",
+                    "name": "Neon EVM",
+                    "symbol": "NEON",
+                    "slug": "neon"
+                  }
+                }
+              },
+              {
+                "contract_address": "ibc/1E43D59E565D41FB4E54CA639B838FFD5BCFC20003D330A56CB1396231AA1CBA",
+                "platform": {
+                  "name": "Osmosis",
+                  "coin": {
+                    "id": "12220",
+                    "name": "Osmosis",
+                    "symbol": "OSMO",
+                    "slug": "osmosis"
+                  }
+                }
+              },
+              {
+                "contract_address": "0xea17E5a9efEBf1477dB45082d67010E2245217f1",
+                "platform": {
+                  "name": "Monad",
+                  "coin": {
+                    "id": "30495",
+                    "name": "Monad",
+                    "symbol": "MON",
+                    "slug": "monad"
+                  }
+                }
+              }
+            ],
+            "infinite_supply": false
+          },
+          {
+            "id": 591,
+            "name": "Solcoin",
+            "symbol": "SOL",
+            "category": "coin",
+            "description": "Solcoin (SOL) is a cryptocurrency . Users are able to generate SOL through the process of mining. Solcoin has a current supply of 289,168,250. The last known price of Solcoin is 0.00000232 USD and is up 0.00 over the last 24 hours.",
+            "slug": "solcoin",
+            "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/591.png",
+            "subreddit": "",
+            "notice": "",
+            "tags": [
+              "mineable"
+            ],
+            "tag-names": [
+              "Mineable"
+            ],
+            "tag-groups": [
+              "OTHERS"
+            ],
+            "urls": {
+              "website": [],
+              "twitter": [],
+              "message_board": [
+                "http://explorer.solcoin.net/chain/Solcoin"
+              ],
+              "chat": [],
+              "facebook": [],
+              "explorer": [
+                "http://explorer.solcoin.net/chain/Solcoin"
+              ],
+              "reddit": [],
+              "technical_doc": [],
+              "source_code": [],
+              "announcement": []
+            },
+            "platform": null,
+            "date_added": "2014-09-07T00:00:00.000Z",
+            "twitter_username": "",
+            "is_hidden": 0,
+            "infinite_supply": false
+          },
+          {
+            "id": 3333,
+            "name": "Sola Token",
+            "symbol": "SOL",
+            "category": "token",
+            "description": "Sola Token (SOL) is a cryptocurrency and operates on the Ethereum platform. Sola Token has a current supply of 127,864,775 with 28,948,936.515258 in circulation. The last known price of Sola Token is 0.00057061 USD and is up 0.00 over the last 24 hours. More information can be found at https://sola.foundation/.",
+            "slug": "sola-token",
+            "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/3333.png",
+            "subreddit": "",
+            "notice": "",
+            "tags": null,
+            "tag-names": null,
+            "tag-groups": null,
+            "urls": {
+              "website": [
+                "https://sola.foundation/"
+              ],
+              "twitter": [
+                "https://twitter.com/solaplatform"
+              ],
+              "message_board": [
+                "https://medium.com/solaplatform"
+              ],
+              "chat": [
+                "https://t.me/solaplatform"
+              ],
+              "facebook": [],
+              "explorer": [
+                "https://etherscan.io/token/0x1f54638b7737193ffd86c19ec51907a7c41755d8",
+                "https://etherscan.io/address/0x1f54638b7737193ffd86c19ec51907a7c41755d8"
+              ],
+              "reddit": [],
+              "technical_doc": [
+                "https://sola.foundation/Sola_Whitepaper_V1-1_EN.pdf"
+              ],
+              "source_code": [],
+              "announcement": []
+            },
+            "platform": {
+              "id": "1027",
+              "name": "Ethereum",
+              "symbol": "ETH",
+              "slug": "ethereum",
+              "token_address": "0x1f54638b7737193ffd86c19ec51907a7c41755d8"
+            },
+            "date_added": "2018-09-24T00:00:00.000Z",
+            "twitter_username": "solaplatform",
+            "is_hidden": 0,
+            "contract_address": [
+              {
+                "contract_address": "0x1f54638b7737193ffd86c19ec51907a7c41755d8",
+                "platform": {
+                  "name": "Ethereum",
+                  "coin": {
+                    "id": "1027",
+                    "name": "Ethereum",
+                    "symbol": "ETH",
+                    "slug": "ethereum"
+                  }
+                }
+              }
+            ],
+            "infinite_supply": false
+          },
+          {
+            "id": 12003,
+            "name": "SOL RUNE - Rune.Game",
+            "symbol": "SOL",
+            "category": "token",
+            "description": "SOL RUNE - Rune.Game (SOL) is a cryptocurrency launched in 2021and operates on the BNB Smart Chain (BEP20) platform. SOL RUNE - Rune.Game has a current supply of 0. The last known price of SOL RUNE - Rune.Game is 0.29352748 USD and is up 0.00 over the last 24 hours. More information can be found at https://rune.game/sol.",
+            "slug": "sol-rune---rune-game",
+            "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/12003.png",
+            "subreddit": "RuneMetaverse",
+            "notice": "",
+            "tags": null,
+            "tag-names": null,
+            "tag-groups": null,
+            "urls": {
+              "website": [
+                "https://rune.game/sol"
+              ],
+              "twitter": [
+                "https://twitter.com/RuneMetaverse"
+              ],
+              "message_board": [
+                "https://runemetaverse.medium.com"
+              ],
+              "chat": [
+                "https://t.me/RuneMetaverse",
+                "https://discord.gg/rune"
+              ],
+              "facebook": [
+                "https://www.facebook.com/RuneMetaverse"
+              ],
+              "explorer": [
+                "https://bscscan.com/token/0x4ffd3b8ba90f5430cda7f4cc4c0a80df3cd0e495",
+                "https://bscscan.com/address/0x4ffd3b8ba90f5430cda7f4cc4c0a80df3cd0e495"
+              ],
+              "reddit": [
+                "https://reddit.com/r/RuneMetaverse"
+              ],
+              "technical_doc": [
+                "https://docs.rune.game/"
+              ],
+              "source_code": [
+                "https://github.com/runefarm"
+              ],
+              "announcement": []
+            },
+            "platform": {
+              "id": "1839",
+              "name": "BNB",
+              "symbol": "BNB",
+              "slug": "bnb",
+              "token_address": "0x4ffd3b8ba90f5430cda7f4cc4c0a80df3cd0e495"
+            },
+            "date_added": "2021-09-20T21:00:25.000Z",
+            "twitter_username": "RuneMetaverse",
+            "is_hidden": 0,
+            "date_launched": "2021-09-13T00:00:00.000Z",
+            "contract_address": [
+              {
+                "contract_address": "0x4ffd3b8ba90f5430cda7f4cc4c0a80df3cd0e495",
+                "platform": {
+                  "name": "BNB Smart Chain (BEP20)",
+                  "coin": {
+                    "id": "1839",
+                    "name": "BNB",
+                    "symbol": "BNB",
+                    "slug": "bnb"
+                  }
+                }
+              }
+            ],
+            "self_reported_tags": [
+              "Marketplace",
+              "VR/AR",
+              "Collectibles & NFTs",
+              "Decentralized Exchange (DEX) Token",
+              "DeFi",
+              "Gaming",
+              "Entertainment",
+              "Mobile",
+              "Payments",
+              "Staking",
+              "DApp",
+              "Ethereum Ecosystem",
+              "Yield Farming",
+              "Binance Chain",
+              "[Deprecated] BNB Smart Chain -> BNB Chain Eco",
+              "DEX",
+              "LP Tokens",
+              "Software",
+              "Metaverse",
+              "Polygon Ecosystem",
+              "Play To Earn"
+            ],
+            "infinite_supply": false
+          },
+          {
+            "id": 28825,
+            "name": "SonicObamaLockheedMartin69Inu",
+            "symbol": "SOL",
+            "category": "token",
+            "description": "SonicObamaLockheedMartin69Inu (SOL) is a cryptocurrency launched in 2023and operates on the Solana platform. SonicObamaLockheedMartin69Inu has a current supply of 399,650,218,335,316 with 0 in circulation. The last known price of SonicObamaLockheedMartin69Inu is 0 USD and is up 0.00 over the last 24 hours. More information can be found at https;//sol.sex.",
+            "slug": "sonicobamalockheedmartin69inu",
+            "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/28825.png",
+            "subreddit": "",
+            "notice": "",
+            "tags": [
+              "memes"
+            ],
+            "tag-names": [
+              "Memes"
+            ],
+            "tag-groups": [
+              "INDUSTRY"
+            ],
+            "urls": {
+              "website": [
+                "https;//sol.sex"
+              ],
+              "twitter": [
+                "https://twitter.com/tickersolonsol"
+              ],
+              "message_board": [],
+              "chat": [
+                "https://t.me/tickersol"
+              ],
+              "facebook": [],
+              "explorer": [
+                "https://solscan.io/token/NLBLjgKvSVtiporRdVEcyssTyr5oPRmjeajVJ4EGW9B"
+              ],
+              "reddit": [],
+              "technical_doc": [],
+              "source_code": [],
+              "announcement": []
+            },
+            "platform": {
+              "id": "5426",
+              "name": "Solana",
+              "symbol": "SOL",
+              "slug": "solana",
+              "token_address": "NLBLjgKvSVtiporRdVEcyssTyr5oPRmjeajVJ4EGW9B"
+            },
+            "date_added": "2023-12-23T03:39:17.000Z",
+            "twitter_username": "tickersolonsol",
+            "is_hidden": 0,
+            "date_launched": "2023-12-18T00:00:00.000Z",
+            "contract_address": [
+              {
+                "contract_address": "NLBLjgKvSVtiporRdVEcyssTyr5oPRmjeajVJ4EGW9B",
+                "platform": {
+                  "name": "Solana",
+                  "coin": {
+                    "id": "5426",
+                    "name": "Solana",
+                    "symbol": "SOL",
+                    "slug": "solana"
+                  }
+                }
+              }
+            ],
+            "self_reported_circulating_supply": 399650218335316,
+            "infinite_supply": false
+          },
+          {
+            "id": 28828,
+            "name": "BonkHoneyHNTMobileSOL",
+            "symbol": "SOL",
+            "category": "token",
+            "description": "BonkHoneyHNTMobileSOL (SOL) is a cryptocurrency launched in 2023and operates on the Solana platform. BonkHoneyHNTMobileSOL has a current supply of 100,000 with 0 in circulation. The last known price of BonkHoneyHNTMobileSOL is 0.05118832 USD and is up 0.00 over the last 24 hours. More information can be found at https://bhhntmsol.io/.",
+            "slug": "bonkhoneyhntmobilesol",
+            "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/28828.png",
+            "subreddit": "",
+            "notice": "",
+            "tags": [
+              "memes"
+            ],
+            "tag-names": [
+              "Memes"
+            ],
+            "tag-groups": [
+              "INDUSTRY"
+            ],
+            "urls": {
+              "website": [
+                "https://bhhntmsol.io/"
+              ],
+              "twitter": [
+                "https://twitter.com/BHHNTMsol"
+              ],
+              "message_board": [],
+              "chat": [
+                "https://t.me/BonkHoneyHNTMobileSOLs"
+              ],
+              "facebook": [],
+              "explorer": [
+                "https://solscan.io/token/5xehNjwuh8EZL2gtUC2jxapKzc94DDVyoMmpw2SbYrXb"
+              ],
+              "reddit": [],
+              "technical_doc": [],
+              "source_code": [],
+              "announcement": []
+            },
+            "platform": {
+              "id": "5426",
+              "name": "Solana",
+              "symbol": "SOL",
+              "slug": "solana",
+              "token_address": "5xehNjwuh8EZL2gtUC2jxapKzc94DDVyoMmpw2SbYrXb"
+            },
+            "date_added": "2024-03-07T07:14:34.000Z",
+            "twitter_username": "BHHNTMsol",
+            "is_hidden": 0,
+            "date_launched": "2023-12-20T00:00:00.000Z",
+            "contract_address": [
+              {
+                "contract_address": "5xehNjwuh8EZL2gtUC2jxapKzc94DDVyoMmpw2SbYrXb",
+                "platform": {
+                  "name": "Solana",
+                  "coin": {
+                    "id": "5426",
+                    "name": "Solana",
+                    "symbol": "SOL",
+                    "slug": "solana"
+                  }
+                }
+              }
+            ],
+            "infinite_supply": false
+          },
+          {
+            "id": 29905,
+            "name": "Solidify",
+            "symbol": "SOL",
+            "category": "token",
+            "description": "Solidify (SOL) is a cryptocurrency launched in 2024and operates on the Ethereum platform. Solidify has a current supply of 200,000,000 with 0 in circulation. The last known price of Solidify is 0.00009578 USD and is up 0.00 over the last 24 hours. More information can be found at https://solidifysecurity.finance/.",
+            "slug": "solidify",
+            "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/29905.png",
+            "subreddit": "",
+            "notice": "",
+            "tags": null,
+            "tag-names": null,
+            "tag-groups": null,
+            "urls": {
+              "website": [
+                "https://solidifysecurity.finance/",
+                "https://solidifysecurity.finance/audit/"
+              ],
+              "twitter": [
+                "https://twitter.com/solidifySscan"
+              ],
+              "message_board": [],
+              "chat": [
+                "https://t.me/Solidifysecurity"
+              ],
+              "facebook": [],
+              "explorer": [
+                "https://etherscan.io/token/0x88490cE333E3F3AA384e5183836142490600DA8C",
+                "https://etherscan.io/address/0x88490cE333E3F3AA384e5183836142490600DA8C"
+              ],
+              "reddit": [],
+              "technical_doc": [],
+              "source_code": [],
+              "announcement": []
+            },
+            "platform": {
+              "id": "1027",
+              "name": "Ethereum",
+              "symbol": "ETH",
+              "slug": "ethereum",
+              "token_address": "0x88490cE333E3F3AA384e5183836142490600DA8C"
+            },
+            "date_added": "2024-03-18T05:30:56.000Z",
+            "twitter_username": "solidifySscan",
+            "is_hidden": 0,
+            "date_launched": "2024-03-10T00:00:00.000Z",
+            "contract_address": [
+              {
+                "contract_address": "0x88490cE333E3F3AA384e5183836142490600DA8C",
+                "platform": {
+                  "name": "Ethereum",
+                  "coin": {
+                    "id": "1027",
+                    "name": "Ethereum",
+                    "symbol": "ETH",
+                    "slug": "ethereum"
+                  }
+                }
+              }
+            ],
+            "self_reported_circulating_supply": 200000000,
+            "infinite_supply": false
+          }
+        ]
+      },
+      "status": {
+        "timestamp": "2026-11-29T23:11:39.803Z",
+        "error_code": 0,
+        "error_message": null,
+        "elapsed": 9,
+        "credit_count": 1,
+        "notice": null
+      }
+    }
+  }
+}

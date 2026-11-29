@@ -1,0 +1,67 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://pro-api.coinmarketcap.com/v5/real-world-assets/issuers/list",
+    "params": {
+      "active": "true",
+      "start": "1",
+      "limit": "5"
+    },
+    "headers": {
+      "X-CMC_PRO_API_KEY": "<redacted>"
+    }
+  },
+  "response": {
+    "httpStatus": 200,
+    "body": {
+      "data": {
+        "issuers": [
+          {
+            "name": "Backed Assets",
+            "website": "https://assets.backed.fi/",
+            "logo": null,
+            "issuer_id": "6878977dcbbf471de3366e85",
+            "num_tokens": 1218
+          },
+          {
+            "name": "Backpack",
+            "website": "https://backpack.exchange",
+            "logo": "https://s2.coinmarketcap.com/static/img/issuer/M7sS2GzR_400x400.png",
+            "issuer_id": "6a2d54b697c45356b1a634f4",
+            "num_tokens": 16
+          },
+          {
+            "name": "bStocks",
+            "website": null,
+            "logo": "https://s2.coinmarketcap.com/static/img/issuer/Untitled_design__2_.png",
+            "issuer_id": "6a2aed5097c45356b1a5f710",
+            "num_tokens": 120
+          },
+          {
+            "name": "Coinbase",
+            "website": "https://www.coinbase.com/en-sg/tokenize",
+            "logo": "https://s2.coinmarketcap.com/static/img/issuer/m_UOfXvz_400x400.png",
+            "issuer_id": "6a72fe7072996604d45c6733",
+            "num_tokens": 233
+          },
+          {
+            "name": "Comtech Gold",
+            "website": "https://www.comtechgold.com/",
+            "logo": "https://s2.coinmarketcap.com/static/img/issuer/comtech.png",
+            "issuer_id": "68904cceabae9b5b9fb35839",
+            "num_tokens": 1
+          }
+        ],
+        "total_size": 24,
+        "has_more": true
+      },
+      "status": {
+        "timestamp": "2026-11-29T23:11:41.737Z",
+        "error_code": "0",
+        "error_message": "",
+        "elapsed": 4,
+        "credit_count": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "cmc-market-agent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An AI market analyst that answers questions with live CoinMarketCap data, as a CLI, an MCP server and (soon) a web chat.",
+  "type": "module",
+  "scripts": {
+    "ask": "tsx --env-file-if-exists=.env src/cli.ts",
+    "mcp": "tsx --env-file-if-exists=.env src/mcp.ts",
+    "probe": "tsx --env-file-if-exists=.env scripts/probe.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

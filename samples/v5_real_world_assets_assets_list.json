@@ -1,0 +1,126 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://pro-api.coinmarketcap.com/v5/real-world-assets/assets/list",
+    "params": {
+      "asset_type": "commodity",
+      "sort": "tokenized_market_cap",
+      "sort_dir": "desc",
+      "start": "1",
+      "limit": "5"
+    },
+    "headers": {
+      "X-CMC_PRO_API_KEY": "<redacted>"
+    }
+  },
+  "response": {
+    "httpStatus": 200,
+    "body": {
+      "data": {
+        "total_size": 4,
+        "has_more": false,
+        "rwa_assets": [
+          {
+            "name": "Gold",
+            "symbol": "GOLD",
+            "slug": "gold",
+            "quotes": [
+              {
+                "symbol": "USD",
+                "crypto_id": 2781,
+                "average_tokenized_price": 3653.090432955603,
+                "tokenized_market_cap": 4475798777.374727,
+                "tokenized_volume_24h": 128285776.10593325,
+                "last_updated": "2026-11-29T23:11:05.000Z"
+              }
+            ],
+            "rwa_id": 1,
+            "asset_type": "commodity",
+            "rwa_rank": 1,
+            "has_tokens": true,
+            "average_tokenized_price": 3653.090432955603,
+            "tokenized_market_cap": 4475798777.374727,
+            "tokenized_volume_24h": 128285776.10593325,
+            "last_updated": "2026-11-29T23:12:11.000Z"
+          },
+          {
+            "name": "Silver",
+            "symbol": "SILVER",
+            "slug": "silver",
+            "quotes": [
+              {
+                "symbol": "USD",
+                "crypto_id": 2781,
+                "average_tokenized_price": 43.90437961383783,
+                "tokenized_market_cap": 0,
+                "tokenized_volume_24h": 53363.48325588,
+                "last_updated": "2026-11-29T23:11:05.000Z"
+              }
+            ],
+            "rwa_id": 5,
+            "asset_type": "commodity",
+            "rwa_rank": 7,
+            "has_tokens": true,
+            "average_tokenized_price": 43.90437961383783,
+            "tokenized_market_cap": 0,
+            "tokenized_volume_24h": 53363.48325588,
+            "last_updated": "2026-11-29T23:12:11.000Z"
+          },
+          {
+            "name": "Crude Oil",
+            "symbol": "CL",
+            "slug": "crude-oil",
+            "quotes": [
+              {
+                "symbol": "USD",
+                "crypto_id": 2781,
+                "average_tokenized_price": 83.20595620151894,
+                "tokenized_market_cap": 0,
+                "tokenized_volume_24h": 0,
+                "last_updated": "2026-11-29T23:11:05.000Z"
+              }
+            ],
+            "rwa_id": 186,
+            "asset_type": "commodity",
+            "rwa_rank": 4671,
+            "has_tokens": true,
+            "average_tokenized_price": 83.20595620151894,
+            "tokenized_market_cap": 0,
+            "tokenized_volume_24h": 0,
+            "last_updated": "2026-11-29T23:12:11.000Z"
+          },
+          {
+            "name": "Palladium",
+            "symbol": "XPD",
+            "slug": "palladium",
+            "quotes": [
+              {
+                "symbol": "USD",
+                "crypto_id": 2781,
+                "average_tokenized_price": 903.9658953815,
+                "tokenized_market_cap": 0,
+                "tokenized_volume_24h": 0,
+                "last_updated": "2026-11-29T23:11:05.000Z"
+              }
+            ],
+            "rwa_id": 16388,
+            "asset_type": "commodity",
+            "rwa_rank": 4670,
+            "has_tokens": true,
+            "average_tokenized_price": 903.9658953815,
+            "tokenized_market_cap": 0,
+            "tokenized_volume_24h": 0,
+            "last_updated": "2026-11-29T23:12:11.000Z"
+          }
+        ]
+      },
+      "status": {
+        "timestamp": "2026-11-29T23:12:32.205Z",
+        "error_code": "0",
+        "error_message": "",
+        "elapsed": 5,
+        "credit_count": 1
+      }
+    }
+  }
+}
