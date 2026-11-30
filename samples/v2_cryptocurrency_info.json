@@ -20,7 +20,7 @@
             "name": "Solana",
             "symbol": "SOL",
             "category": "coin",
-            "description": "Solana (SOL) is a cryptocurrency launched in 2020. Solana has a current supply of 638,407,089.54746974 with 592,485,334.57301068 in circulation. The last known price of Solana is 70.12992634 USD and is down -0.69 over the last 24 hours. It is currently trading on 1193 active market(s) with $2,046,049,981.46 traded over the last 24 hours. More information can be found at https://solana.com.",
+            "description": "Solana (SOL) is a cryptocurrency launched in 2020. Solana has a current supply of 638,407,038.77390456 with 592,485,283.77340734 in circulation. The last known price of Solana is 71.15250436 USD and is up 0.93 over the last 24 hours. It is currently trading on 1193 active market(s) with $2,167,230,835.38 traded over the last 24 hours. More information can be found at https://solana.com.",
             "slug": "solana",
             "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/5426.png",
             "subreddit": "solana",
@@ -149,7 +149,7 @@
               }
             ],
             "self_reported_circulating_supply": 525236893.3,
-            "self_reported_market_cap": 36766221554.01799,
+            "self_reported_market_cap": 37366494928.78691,
             "infinite_supply": true
           },
           {
@@ -157,7 +157,7 @@
             "name": "Wrapped Solana",
             "symbol": "SOL",
             "category": "token",
-            "description": "Wrapped Solana (SOL) is a cryptocurrency and operates on the Solana platform. Wrapped Solana has a current supply of 1,830,660.34251542. The last known price of Wrapped Solana is 70.05960073 USD and is down -0.69 over the last 24 hours. It is currently trading on 15184 active market(s) with $207,558,850.03 traded over the last 24 hours. More information can be found at https://solana.com/.",
+            "description": "Wrapped Solana (SOL) is a cryptocurrency and operates on the Solana platform. Wrapped Solana has a current supply of 1,830,660.34251542. The last known price of Wrapped Solana is 71.1816469 USD and is up 1.09 over the last 24 hours. It is currently trading on 15185 active market(s) with $231,472,755.55 traded over the last 24 hours. More information can be found at https://solana.com/.",
             "slug": "wrapped-solana",
             "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/16116.png",
             "subreddit": "solana",
@@ -764,10 +764,10 @@
         ]
       },
       "status": {
-        "timestamp": "2026-11-29T23:11:39.803Z",
+        "timestamp": "2026-11-30T02:09:54.633Z",
         "error_code": 0,
         "error_message": null,
-        "elapsed": 9,
+        "elapsed": 8,
         "credit_count": 1,
         "notice": null
       }

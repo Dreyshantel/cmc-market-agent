@@ -13,6 +13,7 @@ import {
   getRwaList,
   getRwaQuotes,
 } from './cmc/endpoints.ts';
+import { getRwaPegCheck } from './cmc/peg.ts';
 
 /**
  * The agent's tools. Defined once and shared by the LLM agent (as OpenAI-style function
@@ -119,6 +120,14 @@ export const TOOLS: Tool[] = [
     endpoint: ENDPOINTS.rwaQuotes,
     shape: { symbols },
     run: (cmc, a) => getRwaQuotes(cmc, a.symbols),
+  }),
+  define({
+    name: 'check_rwa_peg',
+    description:
+      'Peg check for tokenized real-world assets: for each token representing the asset (e.g. XAUt, PAXG for GOLD; NVDAX, NVDAon for NVDA), its premium/discount vs the asset\'s average tokenized price, liquidity (deep/ok/thin), the cheapest and priciest token and the spread between them. Per-gram gold tokens are converted to per-ounce; derivatives and tokens without price or market cap are listed as excluded with the reason. Use for "is X on peg", "which token is cheapest / best to hold", "any depegs", "compare issuers of X". Statuses: on_peg (within 0.5%), premium/discount, large_premium/large_discount (over 2%). Max 5 symbols.',
+    endpoint: ENDPOINTS.rwaQuotes,
+    shape: { symbols: symbols.max(5) },
+    run: (cmc, a) => getRwaPegCheck(cmc, a.symbols),
   }),
   define({
     name: 'get_rwa_issuers',

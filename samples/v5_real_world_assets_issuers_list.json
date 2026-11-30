@@ -5,7 +5,7 @@
     "params": {
       "active": "true",
       "start": "1",
-      "limit": "20"
+      "limit": "5"
     },
     "headers": {
       "X-CMC_PRO_API_KEY": "<redacted>"
@@ -50,121 +50,16 @@
             "logo": "https://s2.coinmarketcap.com/static/img/issuer/comtech.png",
             "issuer_id": "68904cceabae9b5b9fb35839",
             "num_tokens": 1
-          },
-          {
-            "name": "Dinari Assets",
-            "website": "https://dinari.com/",
-            "logo": "https://s2.coinmarketcap.com/static/img/issuer/5a59aaed_253f_4771_8e52_4ecc50ef127c_medium.jpg",
-            "issuer_id": "688c6172abae9b5b9fb30359",
-            "num_tokens": 91
-          },
-          {
-            "name": "Fidelity Investments Assets",
-            "website": "https://www.fidelity.com/",
-            "logo": "https://s2.coinmarketcap.com/static/img/issuer/32.png",
-            "issuer_id": "68c117369d7eab1d58ebd51d",
-            "num_tokens": 1
-          },
-          {
-            "name": "Hyperliquid Assets",
-            "website": "https://app.hyperliquid.xyz/trade",
-            "logo": "https://s2.coinmarketcap.com/static/img/issuer/hyperliquid.png",
-            "issuer_id": "699ed38db54c9320b15928e3",
-            "num_tokens": 12
-          },
-          {
-            "name": "Kinesis Assets",
-            "website": "https://kinesis.money/",
-            "logo": "https://s2.coinmarketcap.com/static/img/issuer/3LFB_Kit_400x400.png",
-            "issuer_id": "68e25e8dd4cd001228754c7c",
-            "num_tokens": 1
-          },
-          {
-            "name": "Matrixdock",
-            "website": "https://www.matrixdock.com/",
-            "logo": "https://s2.coinmarketcap.com/static/img/issuer/matrixdock.png",
-            "issuer_id": "68905a7babae9b5b9fb35a8d",
-            "num_tokens": 1
-          },
-          {
-            "name": "NA (Derivatives)",
-            "website": null,
-            "logo": null,
-            "issuer_id": "695e11f774b54210f3b95dc3",
-            "num_tokens": 325
-          },
-          {
-            "name": "Ondo Assets",
-            "website": "https://ondo.finance/",
-            "logo": null,
-            "issuer_id": "688ca4ccabae9b5b9fb3167a",
-            "num_tokens": 592
-          },
-          {
-            "name": "Paxos",
-            "website": "https://www.paxos.com/",
-            "logo": null,
-            "issuer_id": "68904c24abae9b5b9fb35815",
-            "num_tokens": 1
-          },
-          {
-            "name": "PreStocks Assets",
-            "website": "https://prestocks.com/",
-            "logo": null,
-            "issuer_id": "689612983f270c6ff4781b96",
-            "num_tokens": 22
-          },
-          {
-            "name": "Reality",
-            "website": null,
-            "logo": null,
-            "issuer_id": "6a43600c282e7240b76c8bbb",
-            "num_tokens": 71
-          },
-          {
-            "name": "Republic",
-            "website": "https://republic.com/",
-            "logo": "https://s2.coinmarketcap.com/static/img/issuer/for2i2.png",
-            "issuer_id": "6a436076282e7240b76c8bf9",
-            "num_tokens": 2
-          },
-          {
-            "name": "Robinhood",
-            "website": "https://robinhood.com/us/en/",
-            "logo": null,
-            "issuer_id": "6a465832fbe3004b1a0ea2dd",
-            "num_tokens": 111
-          },
-          {
-            "name": "Superstate Assets",
-            "website": "https://superstate.com/",
-            "logo": "https://s2.coinmarketcap.com/static/img/issuer/Adobe_Express___file.png",
-            "issuer_id": "68b902a8f972b459c80de6a5",
-            "num_tokens": 1
-          },
-          {
-            "name": "Swarm Assets",
-            "website": "https://swarm.com/",
-            "logo": "https://s2.coinmarketcap.com/static/img/issuer/11821.png",
-            "issuer_id": "688ca641abae9b5b9fb31815",
-            "num_tokens": 0
-          },
-          {
-            "name": "Tessera Assets",
-            "website": "https://www.tessera.pe/",
-            "logo": "https://s2.coinmarketcap.com/static/img/issuer/tessera.png",
-            "issuer_id": "6a0be4e680ee5978ec4455ce",
-            "num_tokens": 1
           }
         ],
         "total_size": 24,
         "has_more": true
       },
       "status": {
-        "timestamp": "2026-11-29T23:24:56.148Z",
+        "timestamp": "2026-11-30T02:09:56.992Z",
         "error_code": "0",
         "error_message": "",
-        "elapsed": 2,
+        "elapsed": 4,
         "credit_count": 1
       }
     }

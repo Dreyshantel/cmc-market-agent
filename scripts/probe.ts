@@ -17,6 +17,7 @@ const checks: [string, Record<string, unknown>][] = [
   ['get_rwa_assets', { limit: 5 }],
   ['get_rwa_quotes', { symbols: ['GOLD'] }],
   ['get_rwa_issuers', { limit: 5 }],
+  ['check_rwa_peg', { symbols: ['GOLD', 'NVDA'] }],
 ];
 
 for (const [name, args] of checks) {
