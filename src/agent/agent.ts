@@ -86,7 +86,8 @@ export class MarketAgent {
       const calls = reply.tool_calls ?? [];
       if (calls.length === 0) {
         return {
-          answer: (reply.content ?? '').trim() || 'No answer was produced.',
+          // Some models add citation markers like 【check_rwa_peg】; sources are shown separately.
+          answer: (reply.content ?? '').replace(/\s*【[^】]*】/g, '').trim() || 'No answer was produced.',
           steps,
           sources: this.cmc.calls.slice(callsBefore),
           creditsUsed: this.cmc.creditsUsed - creditsBefore,
